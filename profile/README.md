@@ -22,7 +22,7 @@ Ask Claude Code to plan a change, let Codex implement it in an isolated Git work
 - **Review changes before applying them.** Preview diffs and approve specific excluded files. Oksoko checks the approved content before applying the delivery.
 - **Keep control of your projects.** Archive a registration with `oksoko forget` while keeping the project files on disk.
 
-Use the CLI, Web Panel, Telegram or local MCP and ACP interfaces. Connect Claude Code, OpenAI Codex, Google Antigravity, OpenCode or a local OpenAI-compatible model such as Ollama. [Adapter capabilities](https://github.com/oksoko-ai/oksoko/blob/main/docs/ADAPTERS.md)
+Use the CLI, Web Panel, Telegram or local MCP and ACP interfaces. Connect Claude Code, OpenAI Codex, Google Antigravity, OpenCode (including tested releases on Apple Silicon) or a local OpenAI-compatible model such as Ollama. [Adapter capabilities](https://github.com/oksoko-ai/oksoko/blob/main/docs/ADAPTERS.md)
 
 ### Get started
 
