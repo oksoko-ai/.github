@@ -9,19 +9,23 @@
   <p><em>Your AI subscriptions. Your team. Your rules.</em></p>
 </div>
 
-**Oksoko** is a self-hosted, provider-independent, quota-aware multi-agent orchestration platform written in pure Python 3.11+ with zero external runtime dependencies.
+[![Latest Oksoko release](https://img.shields.io/github/v/release/oksoko-ai/oksoko?label=Latest%20release&color=16765d)](https://github.com/oksoko-ai/oksoko/releases/latest) · [Release notes](https://github.com/oksoko-ai/oksoko/releases/latest) · [Changelog](https://github.com/oksoko-ai/oksoko/blob/main/CHANGELOG.md)
 
-It lets you coordinate **Claude Code**, **OpenAI Codex**, and **Google Antigravity** (plus local OpenAI-compatible models such as Ollama and extensible SDK adapters) from a single conversation, CLI, local MCP/ACP server, Web Panel, or Telegram — without paying for duplicate API keys or letting agents run unchecked.
+**Oksoko** is a self-hosted platform for coordinating AI agents across providers. Its core runs on Python 3.11+ with no third-party runtime dependencies.
 
-### Key Capabilities (`v0.6.9`)
-- **Multi-agent workflows:** `TEAM` (isolated worktree writes with line-by-line diff preview & SHA-256 digest approval), `Auto`, `Council`, `Court`, anonymous 2–4 candidate `Tournament`, `Shadow`, and `Autopilot`.
-- **Quota & billing safety:** Fail-closed subscription/free billing checks, zero-overage guardrails, shared quota pool awareness, per-agent reserves, optional hard quota cutoffs, and live mid-task handover.
-- **Full transparency:** Expandable *"Who did the work?"* subtask attribution (profile, model, effort, token counts, quota observations), Flight Recorder traces, and `shell=False` acceptance-criteria verification.
-- **Cross-platform:** Native user-local installers and verified updaters for **Linux**, **macOS** (`scripts/install.sh`), and **Windows** (`scripts/install.ps1`).
+Ask Claude Code to plan a change, let Codex implement it in an isolated Git worktree, then ask another agent to review the diff. You choose which providers can work on each project and when to apply the changes.
 
-### Start Here
-- **Repository:** [oksoko-ai/oksoko](https://github.com/oksoko-ai/oksoko)
-- **Latest Release:** [v0.6.9](https://github.com/oksoko-ai/oksoko/releases/latest)
-- **AI-Assisted Setup (EN/TR):** [AI_INSTALL.md](https://github.com/oksoko-ai/oksoko/blob/main/AI_INSTALL.md)
-- **Installation & Rollback:** [docs/INSTALLATION.md](https://github.com/oksoko-ai/oksoko/blob/main/docs/INSTALLATION.md)
-- **Roadmap:** [ROADMAP.md](https://github.com/oksoko-ai/oksoko/blob/main/ROADMAP.md)
+### What you can do
+
+- **Coordinate a team.** Define dependencies between TEAM subtasks. Independent branches can run in parallel. Compare proposals in a Council or Tournament, or hand work to another agent using a saved checkpoint.
+- **Manage quotas.** Set reserves and usage limits for your accounts. Inspect routing decisions and see which profile, model and effort each subtask used.
+- **Review changes before applying them.** Preview diffs and approve specific excluded files. Oksoko checks the approved content before applying the delivery.
+- **Keep control of your projects.** Archive a registration with `oksoko forget` while keeping the project files on disk.
+
+Use the CLI, Web Panel, Telegram or local MCP and ACP interfaces. Connect Claude Code, OpenAI Codex, Google Antigravity, OpenCode or a local OpenAI-compatible model such as Ollama. [Adapter capabilities](https://github.com/oksoko-ai/oksoko/blob/main/docs/ADAPTERS.md)
+
+### Get started
+
+- [Oksoko repository](https://github.com/oksoko-ai/oksoko) · [Türkçe](https://github.com/oksoko-ai/oksoko/blob/main/docs/tr/README.md)
+- [Install on Linux, macOS or Windows](https://github.com/oksoko-ai/oksoko/blob/main/docs/INSTALLATION.md) · [AI-assisted setup in English and Turkish](https://github.com/oksoko-ai/oksoko/blob/main/AI_INSTALL.md)
+- [Roadmap](https://github.com/oksoko-ai/oksoko/blob/main/ROADMAP.md) · [Known limitations](https://github.com/oksoko-ai/oksoko/blob/main/KNOWN_LIMITATIONS.md)
