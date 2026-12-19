@@ -18,6 +18,7 @@ Ask Claude Code to plan a change, let Codex implement it in an isolated Git work
 ### What you can do
 
 - **Coordinate a team.** Define dependencies between TEAM subtasks. Independent branches can run in parallel. Compare proposals in a Council or Tournament, or hand work to another agent using a saved checkpoint.
+- **Manage agent profiles.** Verify named Claude, Codex and Antigravity accounts, choose a profile for a task and remove its Oksoko registration.
 - **Manage quotas.** Set reserves and usage limits for your accounts. Inspect routing decisions and see which profile, model and effort each subtask used.
 - **Review changes before applying them.** Preview diffs and approve specific excluded files. Oksoko checks the approved content before applying the delivery.
 - **Keep control of your projects.** Archive a registration with `oksoko forget` while keeping the project files on disk.
